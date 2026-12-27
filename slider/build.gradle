@@ -26,9 +26,9 @@ ext {
     developerName = 'Milos Marinkovic'
     developerEmail = 'milosmns@gmail.com'
 
-    licenseName = 'GNU General Public License, Version 3.0'
-    licenseUrl = 'http://www.gnu.org/licenses/gpl-3.0.en.html'
-    allLicenses = ["GPL-3.0"]
+    licenseName = 'Open Attribution & No-AI-Training License, Version 1.0'
+    licenseUrl = 'https://github.com/appifyhub/oanat-license'
+    allLicenses = ["OANAT-1.0"]
 }
 
 android {
